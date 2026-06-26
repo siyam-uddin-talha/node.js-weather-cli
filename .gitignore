@@ -1,0 +1,4 @@
+node_modules/
+.npm-cache/
+.pnpm-store/
+.code-tours/
